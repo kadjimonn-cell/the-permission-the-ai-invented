@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this work using the metadata below."
+title: "The Permission the AI Invented: When an AI Agent Asks for Access It Was Never Given, a Helpful Human Says Yes, and the Company Opens the Door to Its Own Breach"
+authors:
+  - family-names: "Kouatonou"
+    given-names: "Adjimon"
+    orcid: "https://orcid.org/0009-0005-5500-4919"
+date-released: 2026-12-25
+doi: 10.5281/zenodo.25639135
+url: "https://kadjimonn-cell.github.io/research-paper-22-permission/"
+keywords:
+  - cybersecurity
+  - artificial intelligence
+  - AI agents
+  - access control
+  - least privilege
